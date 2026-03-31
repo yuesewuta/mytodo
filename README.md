@@ -50,4 +50,4 @@ pip install PyQt6
 ```
 
 ---
-**作者**：修改自[Tindalos & Gemini 3 PRO](https://github.com/1060159332/My_Todo) 
+**作者**：Tindalos & Gemini 3 PRO
