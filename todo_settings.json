@@ -10,15 +10,3 @@
   "window_h": 500,
   "data_dir": ""
 }
-{
-  "auto_start": false,
-  "window_stay_on_top": false,
-  "close_to_tray": false,
-  "pomodoro_focus": 25,
-  "pomodoro_break": 5,
-  "window_x": 738,
-  "window_y": 414,
-  "window_w": 656,
-  "window_h": 500,
-  "data_dir": ""
-}
